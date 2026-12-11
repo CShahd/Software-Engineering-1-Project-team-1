@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChargeSpot - Smart EV Charging Station Locator and Booking System</title>
+  <meta name="description" content="Find EV charging stations, check live charger availability and reserve a slot before you arrive.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c8f33d'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%230e2230'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script>window.CS_CONFIG = { demoTools: true }; /* set demoTools:false to hide the "jump to start" helper for real use */</script>
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="#/" aria-label="ChargeSpot home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 2 5 13.5h5.5L9 22l9.5-12H13z" fill="#0e2230"/></svg></span>
+        <span>ChargeSpot<small>Smart EV charging</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div class="userbox" id="userbox"></div>
+    </div>
+  </header>
+  <div class="clockbar hidden" id="clockbar" role="status"></div>
+  <main id="app" aria-live="off"><div class="card empty"><b>Loading ChargeSpot...</b>Preparing the demo network.</div></main>
+  <div id="toasts" role="status" aria-live="polite"></div>
+  <footer>ChargeSpot - CS 1350 Software Engineering 1 - Al-Imam Mohammad Ibn Saud Islamic University. Demo data is stored in this browser only.</footer>
+  <noscript><div class="card empty"><b>JavaScript is required</b>ChargeSpot needs JavaScript to run.</div></noscript>
+
+  <script src="js/util.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/driver.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
